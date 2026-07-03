@@ -1,0 +1,25 @@
+Patient_ID,Drug_Name
+P1,Paracetamol
+P1,Ibuprofen
+P2,Dextromethorphan
+P2,Cetirizine
+P3,Metformin
+P3,Amlodipine
+P4,Losartan
+P4,Metformin
+P5,Omeprazole
+P5,Cetirizine
+P6,Salbutamol
+P6,Budesonide
+P7,Azithromycin
+P7,Paracetamol
+P8,Loratadine
+P8,Phenylephrine
+P9,Glimepiride
+P9,Metformin
+P10,Diclofenac
+P10,Pantoprazole
+P11,Ferrous Sulfate
+P11,Cholecalciferol
+P12,Levothyroxine
+P12,Omeprazole

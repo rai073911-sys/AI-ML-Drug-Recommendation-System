@@ -1,0 +1,35 @@
+Disease,Symptoms,Drug_Name
+Fever,"fever headache",Paracetamol
+Fever,"fever chills",Ibuprofen
+Fever,"high fever body pain",Naproxen
+Fever,"viral fever fatigue",Acetaminophen
+Cough,"dry cough",Dextromethorphan
+Cough,"persistent cough sore throat",Benzonatate
+Cough,"wet cough mucus",Guaifenesin
+Cold,"runny nose",Cetirizine
+Cold,"sneezing nasal congestion",Loratadine
+Cold,"blocked nose sore throat",Phenylephrine
+Diabetes,"high sugar",Metformin
+Diabetes,"frequent urination excessive thirst",Glimepiride
+Diabetes,"high blood glucose fatigue",Sitagliptin
+Hypertension,"high blood pressure",Amlodipine
+Hypertension,"high bp dizziness",Losartan
+Hypertension,"persistent hypertension",Lisinopril
+Asthma,"shortness of breath wheezing",Salbutamol
+Asthma,"chest tightness cough",Budesonide
+Migraine,"severe headache nausea",Sumatriptan
+Migraine,"headache sensitivity to light",Rizatriptan
+Allergy,"itching skin rash",Cetirizine
+Allergy,"sneezing watery eyes",Fexofenadine
+Gastritis,"stomach pain acidity",Omeprazole
+Gastritis,"heartburn acid reflux",Pantoprazole
+GERD,"acid reflux chest burning",Esomeprazole
+Arthritis,"joint pain swelling",Diclofenac
+Arthritis,"knee pain inflammation",Celecoxib
+Anemia,"low hemoglobin fatigue",Ferrous Sulfate
+Vitamin D Deficiency,"bone pain muscle weakness",Cholecalciferol
+Hypothyroidism,"fatigue weight gain",Levothyroxine
+Urinary Tract Infection,"burning urination frequent urination",Nitrofurantoin
+Urinary Tract Infection,"pain while urinating",Ciprofloxacin
+Pneumonia,"fever cough breathing difficulty",Azithromycin
+Bronchitis,"productive cough chest discomfort",Amoxicillin

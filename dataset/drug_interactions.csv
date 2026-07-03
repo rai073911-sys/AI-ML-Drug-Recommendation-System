@@ -1,0 +1,11 @@
+Drug1,Drug2,Warning
+Paracetamol,Ibuprofen,Concurrent use may increase the risk of gastrointestinal bleeding.
+Metformin,Amlodipine,Use with caution in patients with kidney impairment.
+Cetirizine,Dextromethorphan,May increase drowsiness and dizziness.
+Losartan,Ibuprofen,Ibuprofen may reduce the blood pressure lowering effect of Losartan.
+Omeprazole,Clopidogrel,Omeprazole may reduce the effectiveness of Clopidogrel.
+Amoxicillin,Methotrexate,May increase methotrexate toxicity.
+Warfarin,Aspirin,High risk of bleeding when used together.
+Azithromycin,Amiodarone,May increase the risk of heart rhythm abnormalities.
+Diclofenac,Ibuprofen,Using two NSAIDs together increases stomach ulcer risk.
+Metformin,Ciprofloxacin,Monitor blood glucose carefully during combined therapy.
